@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiApp1", "MauiApp1\MauiApp1.csproj", "{368BCB70-1DEC-420A-AFA5-BF2D52ED32E6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{368BCB70-1DEC-420A-AFA5-BF2D52ED32E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{368BCB70-1DEC-420A-AFA5-BF2D52ED32E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{368BCB70-1DEC-420A-AFA5-BF2D52ED32E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{368BCB70-1DEC-420A-AFA5-BF2D52ED32E6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

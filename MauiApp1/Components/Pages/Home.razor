@@ -1,0 +1,19 @@
+﻿@page "/"
+@using MauiApp1.Models
+@using MauiApp1.Services
+
+<h1>Hello, world!</h1>
+
+Welcome to your new app.
+
+@code
+{
+    public List<Product> products;
+    [Parameter]
+    private IProductService _productService;
+
+    protected override async Task OnInitializedAsync()
+    {
+      products =   _productService.GetAllProduct();
+    }
+}

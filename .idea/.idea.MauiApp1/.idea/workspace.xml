@@ -9,11 +9,22 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9538d7c2-4960-4e7f-b658-fea0ca59fae9" name="Changes" comment="" />
+    <list default="true" id="9538d7c2-4960-4e7f-b658-fea0ca59fae9" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.MauiApp1/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MauiApp1/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MauiApp1/Components/Pages/Home.razor" beforeDir="false" afterPath="$PROJECT_DIR$/MauiApp1/Components/Pages/Home.razor" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MauiApp1/DbContext/ApplicationDbCotext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MauiApp1/DbContext/ApplicationDbCotext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MauiApp1/Repositories/ProductRepository.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MauiApp1/Repositories/ProductRepository.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MauiApp1/Services/ProductService.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MauiApp1/Services/ProductService.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MauiApp1/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/MauiApp1.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MauiApp1/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/MauiApp1.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MauiApp1/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/MauiApp1.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/MauiApp1/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/MauiApp1.AssemblyInfoInputs.cache" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="InvalidFacetManager">
     <ignored-facets>
@@ -36,6 +47,8 @@
     "DeviceKind#com.jetbrains.rider.run.multiPlatform.ios.devices.IOSDevicesProvider": "Simulator",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "macOS.MauiApp1.executor": "Debug",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -63,7 +76,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1766886065048</updated>
-      <workItem from="1766886066138" duration="1301000" />
+      <workItem from="1766886066138" duration="2166000" />
     </task>
     <servers />
   </component>

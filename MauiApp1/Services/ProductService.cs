@@ -1,3 +1,4 @@
+using MauiApp1.Models;
 using MauiApp1.Repositories;
 
 namespace MauiApp1.Services;

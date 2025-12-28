@@ -1,4 +1,5 @@
 using MauiApp1.DbContext;
+using MauiApp1.Models;
 
 namespace MauiApp1.Repositories;
 

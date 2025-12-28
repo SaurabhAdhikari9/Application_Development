@@ -11,6 +11,12 @@ public static class ApplicationDbCotext
             Id = 1,
             Name = "Apple",
             Price = 100,
+        },
+        new Product
+        {
+            Id = 2,
+            Name = "Apple2",
+            Price = 100,
         }
     };
 }

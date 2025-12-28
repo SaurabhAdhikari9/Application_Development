@@ -1,17 +1,39 @@
 ﻿@page "/"
 @using MauiApp1.Models
 @using MauiApp1.Services
-
+@inject IProductService _productService;
 <h1>Hello, world!</h1>
 
 Welcome to your new app.
+@if (products.Count() > 0)
+{
+    <table class="table">
+        <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var product in products)
+        {
+            <tr>
+                <td>@product.Id</td>
+                <td>@product.Name</td>
+                <td>@product.Price</td>
+                <td><button class="btn-primary btn">Edit</button></td>
+                
+            </tr>
+        }
+        </tbody>
+    </table>
+}
 
 @code
 {
     public List<Product> products;
-    [Parameter]
-    private IProductService _productService;
-
     protected override async Task OnInitializedAsync()
     {
       products =   _productService.GetAllProduct();

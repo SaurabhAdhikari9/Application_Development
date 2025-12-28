@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/saurav/projects/MauiApp1/MauiApp1/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/scopedcss/bundle/MauiApp1.styles.css",
+      "PackagePath": "staticwebassets/MauiApp1.styles.css"
+    },
+    {
+      "Id": "/Users/saurav/projects/MauiApp1/MauiApp1/wwwroot/css/app.css",
+      "PackagePath": "staticwebassets/css/app.css"
+    },
+    {
+      "Id": "/Users/saurav/projects/MauiApp1/MauiApp1/wwwroot/css/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/css/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/saurav/projects/MauiApp1/MauiApp1/wwwroot/css/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/css/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/saurav/projects/MauiApp1/MauiApp1/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "/Users/saurav/projects/MauiApp1/MauiApp1/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/staticwebassets/msbuild.MauiApp1.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/staticwebassets/msbuild.build.MauiApp1.props",
+      "PackagePath": "build\\MauiApp1.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/staticwebassets/msbuild.buildMultiTargeting.MauiApp1.props",
+      "PackagePath": "buildMultiTargeting\\MauiApp1.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/staticwebassets/msbuild.buildTransitive.MauiApp1.props",
+      "PackagePath": "buildTransitive\\MauiApp1.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
